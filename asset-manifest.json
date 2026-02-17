@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/react-movies/static/css/main.a26a05bb.css",
+    "main.js": "/react-movies/static/js/main.eb3a7d7d.js",
+    "index.html": "/react-movies/index.html",
+    "main.a26a05bb.css.map": "/react-movies/static/css/main.a26a05bb.css.map",
+    "main.eb3a7d7d.js.map": "/react-movies/static/js/main.eb3a7d7d.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a26a05bb.css",
+    "static/js/main.eb3a7d7d.js"
+  ]
+}
